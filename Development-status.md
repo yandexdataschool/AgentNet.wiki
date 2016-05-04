@@ -56,7 +56,7 @@ Below is the list of library components and development vectors. All of these ar
 * Technical stuff
   * [high] Ensuring Python3 compatibility
     * including examples
-  * [medium] TensorFlow
+  * [medium] TensorFlow backend (manual or TensorFuse)
   * [high] Making tests out examples 
 
 * Explanatory material

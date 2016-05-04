@@ -1,9 +1,9 @@
 # Installing AgentNet
 
-At this point AgentNet is supported for Linux and Mac OS. 
+At this point AgentNet is supported for Linux and Mac OS.
+We also provide a platform-agnostic Docker container with AgentNet and most popular analytical libraries.
 
-We also provide a platform-agnostic Docker installation option
-
+Any assistance with AgentNet installation, as well as your feedback, ideas and bug reports are very welcome.
 
 ## Linux and Mac OS Installation
 This far the instalation was only tested on Ubuntu, yet an experienced user is unlikely to have problems installing it onto other Linux or Mac OS Machine
@@ -28,7 +28,7 @@ We use [Yandex REP](https://github.com/yandex/rep) container to provide data ana
 ##### To download/run the container, run
  * ``` [sudo] docker run -d -p 1234:8888 justheuristic/agentnet:develop```
  * Jupyter will now be available at `localhost:1234`
- * You can replace 1234 with whatever port you want it on.
+ * You can replace `1234` with whatever port you want it on.
 
 
 ## Windows installation
@@ -36,3 +36,15 @@ We recommend running the docker container, using docker-machine (see docker inst
 
 Technically if you managed to get Lasagne working on Windows, you can follow the Linux instruction.
 However, we cannot guarantee that this will work consistently.
+
+A guide on how to install lasagne on windows can be found in [this awesome tutorial](https://github.com/Lasagne/Lasagne/wiki/From-Zero-to-Lasagne).
+If you managed to make it running, please contribute your solution (even if it was straightforward).
+
+
+## Under construction
+Our current priorities are
+ * Ensuring AgentNet works with python3.*
+ * TensorFlow compatibility (via TensorFuse+Lasagne-tf or manually)
+ * Writing ReadTheDocs pages
+
+

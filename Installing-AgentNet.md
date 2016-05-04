@@ -6,12 +6,15 @@ We also provide a platform-agnostic Docker container with AgentNet and most popu
 Any assistance with AgentNet installation, as well as your feedback, ideas and bug reports are very welcome.
 
 ## Linux and Mac OS Installation
-This far the instalation was only tested on Ubuntu, yet an experienced user is unlikely to have problems installing it onto other Linux or Mac OS Machine
-Currently the minimal dependencies are bleeding edge Theano and Lasagne.
+This far the installation was only tested on Ubuntu, yet an experienced user is unlikely to have problems installing it onto other Linux or Mac OS Machine
+Currently the minimal dependencies are __bleeding edge__ Theano and Lasagne.
 You can find a guide to installing them here 
 * http://lasagne.readthedocs.io/en/latest/user/installation.html#bleeding-edge-version
 
-If you have both of them, you can install agentnet with these commands
+If you have both of them, you can install agentnet with
+* `[sudo] pip install --upgrade https://github.com/yandexdataschool/AgentNet/archive/master.zip`
+
+However, we recommend you to install with these commands
 ```
  git clone https://github.com/justheuristic/AgentNet
  cd AgentNet

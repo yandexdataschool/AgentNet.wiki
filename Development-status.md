@@ -9,9 +9,9 @@ Below is the list of library components and development vectors. All of these ar
  * Environment
  * Objective
  * Agent architecture
-   * MDP (RL) agent
-   * Generator
-   * Fully customizable agent
+    * MDP (RL) agent
+    * Generator
+    * Fully customizable agent
  * Experiment platform
     * [high] Experiment setup zoo
     * [medium] Pre-trained model zoo

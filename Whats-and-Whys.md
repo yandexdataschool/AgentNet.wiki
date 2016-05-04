@@ -1,13 +1,14 @@
 ## What?
 
-AgentNet is a lightweight library to build and train neural networks for reinforcement learning using Theano+Lasagne.
+AgentNet is a lightweight library for deep reinforcement learning using Theano+Lasagne. It also provides support for attentive and long-term memory networks.
+
 
 The main objectives are:
-* easy way of tinkering with reinforcement learning architectures
-* just as simple prototyping of Attention and Long Term Memory architectures
-* ease of experiment conduction and reproducibility
-* full integration with Lasagne and Theano
-
+* Easy prototyping for reinforcement learning architectures
+* Support for arbitrary recurrent, attentive and long-term memory networks
+* Ease of experiment conduction and reproducibility
+* Full integration with Lasagne and Theano
+ * [next step - full integration with TensorFlow]
 
 
 ## Why?

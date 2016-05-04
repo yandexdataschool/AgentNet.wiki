@@ -23,6 +23,10 @@ However, we recommend you to install with these commands
 
 
 ## [Docker container](https://hub.docker.com/r/justheuristic/agentnet/)
+
+We use [Yandex REP](https://github.com/yandex/rep) container to provide data analysis tools (Jupyter, Matplotlib, Pandas, etc)
+
+##### To download/install/run the container, use
  1. install [Docker](http://docs.docker.com/installation/), 
  2. make sure `docker` daemon is running (`sudo service docker start`)
  3. make sure no application is using port 1234 (this is the default port that can be changed) 
@@ -30,12 +34,6 @@ However, we recommend you to install with these commands
  5. Access via localhost:1234 or whatever port you chose
 This installation contains an installation of AgentNet, along with latest Theano and Lasagne libraries.
 
-We use [Yandex REP](https://github.com/yandex/rep) container to provide data analysis tools (Jupyter, Matplotlib, Pandas, etc)
-
-##### To download/run the container, run
- * ``` [sudo] docker run -d -p 1234:8888 justheuristic/agentnet:develop```
- * Jupyter will now be available at `localhost:1234`
- * You can replace `1234` with whatever port you want it on.
 
 
 ## Windows installation

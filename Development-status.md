@@ -1,6 +1,8 @@
 ## Current state & priorities
 The library is currently in active development and there is much to be done yet.
 
+Below is the list of library components and development vectors. All of these are open to your ideas and contributions.
+
 [priority] Component; no priority means "done"
 
 * Core components

@@ -1,6 +1,6 @@
 ## What?
 
-The final framework is planned to be built on and fully compatible with awesome Lasagne[6] with some helper functions to facilitate learning.
+AgentNet is a lightweight library to build and train neural networks for reinforcement learning using Theano+Lasagne.
 
 The main objectives are:
 * easy way of tinkering with reinforcement learning architectures

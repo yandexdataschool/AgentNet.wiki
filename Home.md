@@ -6,8 +6,7 @@ A lightweight library to build and train neural networks for reinforcement learn
 
 
 ## Installation
-
-An installation guide can be found [here](https://github.com/yandexdataschool/AgentNet/wiki/Installing-AgentNet)
+[Here's an installation guide](https://github.com/yandexdataschool/AgentNet/wiki/Installing-AgentNet)
 
 In short, 
  * Manual install

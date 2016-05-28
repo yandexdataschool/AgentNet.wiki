@@ -1,4 +1,4 @@
-This page will (hopefully) maintain a list of controversial architecture solutions ("crutches") accepted into AgentNet because ~reasons~.
+This page will (hopefully) contain a list of controversial architecture solutions ("crutches") accepted into AgentNet because ~reasons~.
 
 The main purpose of this place is to determine whence these crutches are no longer of use and replace them.
 
